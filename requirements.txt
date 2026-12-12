@@ -1,0 +1,4 @@
+pymodbus>=3.16.0
+websockets>=14.0
+ocpp>=2.0.0
+pytest>=8.0.0
